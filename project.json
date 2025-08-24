@@ -1,0 +1,31 @@
+{
+  "title": "t4_moreno",
+  "date": "23/08/25",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "t4_moreno.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 1,
+  "mediaFiles": 7,
+  "totalSize": 236322,
+  "files": [
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "ladrillos.png",
+    "marco_de_numeros_dorado.png",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "t4_moreno.jclic",
+    "t4_moreno.jclic.js"
+  ]
+}
